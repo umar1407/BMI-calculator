@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+ <div class="container">
+  <div class="card">
+    <h1 class="heading">BMI Calculator</h1>
+
+    <div class="field">
+  <h3>Height in CM:</h3>
+  <input type="text" id="height" class="input">
+</div>
+
+<div class="field">
+  <h3>Weight in KG:</h3>
+  <input type="text" id="weight" class="input">
+</div>
+
+
+   
+    <button class="btn">Calculate</button>
+    <p id="result"></p>
+    <div class="bmi-range-card">
+  <div class="range-bar">
+    <div class="under"></div>
+    <div class="normal"></div>
+    <div class="over"></div>
+    <div class="obese"></div>
+  </div>
+
+  <div class="labels">
+    <div>
+      <p class="title">UNDER WEIGHT</p>
+      <p class="value">&lt; 18.5</p>
+    </div>
+    <div>
+      <p class="title">NORMAL</p>
+      <p class="value">18.5 – 25</p>
+    </div>
+    <div>
+      <p class="title">OVER WEIGHT</p>
+      <p class="value">25 – 30</p>
+    </div>
+    <div>
+      <p class="title">OBESE</p>
+      <p class="value">≥ 30</p>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+
+</body>
+</html>
